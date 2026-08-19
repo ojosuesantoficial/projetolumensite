@@ -154,7 +154,7 @@ function initWhatsAppForms() {
       const baseMsg = "Olá! Gostaria de conhecer as soluções da Lumen Music IA.";
       const finalMsg = emailOrIdea ? `${baseMsg} Meu contato/projeto: ${emailOrIdea}` : baseMsg;
       
-      window.open(`https://wa.me/5561993984868?text=${finalMsg}`, '_blank');
+      window.open(`https://wa.me/5519988946958?text=${finalMsg}`, '_blank');
     });
   }
 }
